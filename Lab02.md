@@ -1,4 +1,4 @@
-### MOVIMENTAÇÃO DO ROBÔ<br/>
+### **Movimentação do Robô**<br/>
 Consideramos que o robô pode tomar somente dois caminhos dado um `deltaX` e um `deltaY`, sendo esses:
 - mover-se `deltaX` totalmente no eixo X primeiro e depois `deltaY` totalmente no eixo Y.
 ```
@@ -14,7 +14,7 @@ Consideramos que o robô pode tomar somente dois caminhos dado um `deltaX` e um 
 ```
 <sup>Em que [ ] representa o caminho que o robô irá fazer.</sup>
 
-### TIPOS DE ROBÔ<br/>
+### **Tipos de Robô**<br/>
 Os 4 robôs adicionais que criamos são:
 - *Robô Terrestre Xadrex*
     - move-se ou como a peça Cavalo, que anda duas posições em uma direção e uma na outra, formando um L; ou um Peão, que deve andar uma ou duas posições para alguma direção.
