@@ -2,6 +2,6 @@
 Aqui você vai encontrar as explicações dos labs anteriores, seus diagramas e... só isso na verdade.
 
 ### Labs anteriores:
-* Lab02
+* [Lab02](https://github.com/lucasUnicamp/MC322/wiki/Lab02)
 * Lab03
 * Lab04 (ATUAL)
