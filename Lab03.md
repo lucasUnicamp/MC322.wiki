@@ -28,7 +28,7 @@ Os 2 tipos de sensores que criamos são:
  Assim, um robô que tenha o sensor de obstáculo testa se há caminhos livres antes de se movimentar, tal como um robô do Lab02, ao invés de mover-se até bater em algo.
 
 ### **Menu Interativo**<br/>
-![Arte Promocional do Menu Interativo](assets/artePromocional.png)
+[[assets/artePromocional.png|Arte promocional do Menu Interativo]]
  
  O Menu Interativo criado é bastante simples, recebendo apenas entradas de valores inteiros[^1] que agem como opções do menu. O programa inicia-se nesse menu, a partir do qual o usuário poderá escolher um dos robôs para controlar digitando seu número específico. Isso exibirá o submenu do robô, que listará as ações específicas desse. Ao escolher uma, basta digitar os parâmetros que serão pedidos para que o robô realize a ação desejada.<br/>
 
