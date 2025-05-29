@@ -16,5 +16,5 @@ Dentro da pasta MC322, use os comandos para compilação e execução do lab de 
 ### Labs anteriores
 * [Lab02](https://github.com/lucasUnicamp/MC322/wiki/Lab02)
 * [Lab03](https://github.com/lucasUnicamp/MC322/wiki/Lab03)
-* [Lab04](https://github.com/lucasUnicamp/MC322) (ATUAL)
+* [Lab04](https://github.com/lucasUnicamp/MC322?tab=readme-ov-file#--explica%C3%A7%C3%B5es) (ATUAL)
 
