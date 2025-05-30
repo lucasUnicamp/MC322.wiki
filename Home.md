@@ -2,7 +2,7 @@ Bem-vindo à wiki do nosso repertório! Aqui você vai encontrar informações i
 
 ### Instruções de Execução
 Dentro da pasta MC322, use os comandos para compilação e execução do lab de sua escolha:<br/>
-- `javac -d bin src/LabXX/cliente/*.java src/LabXX/simulador/*.java`
+- `javac -d bin src/Lab04/cliente/*.java src/Lab04/simulador/*.java .\src\Lab04\simulador\excecoes\*.java .\src\Lab04\simulador\interfaces\*.java`
 - `java -cp bin cliente.Main`
 
 <sup>Obviamente substituindo o `XX` pelo respectivo número do lab</sup>
