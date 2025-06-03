@@ -17,5 +17,4 @@ Dentro da pasta MC322, use os comandos para compilação e execução do lab de 
 * [Lab02](https://github.com/lucasUnicamp/MC322/wiki/Lab02)
 * [Lab03](https://github.com/lucasUnicamp/MC322/wiki/Lab03)
 * [Lab04](https://github.com/lucasUnicamp/MC322/wiki/Lab04)
-* [Lab05](https://github.com/lucasUnicamp/MC322) (Atual)
 
